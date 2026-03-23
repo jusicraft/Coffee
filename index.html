@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#4a2c2a">
+    <title>Kávový deník</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <header class="header">
+            <h1>☕ Kávový deník</h1>
+        </header>
+
+        <main class="main">
+            <section class="section user-section">
+                <label for="user-select" class="section-label">Kdo jsi?</label>
+                <select id="user-select" class="user-select">
+                    <option value="">Načítám uživatele...</option>
+                </select>
+            </section>
+
+            <section class="section drinks-section">
+                <h2 class="section-label">Co jsi vypil/a?</h2>
+                <div id="drinks-list" class="drinks-list">
+                </div>
+            </section>
+
+            <section class="section submit-section">
+                <button id="submit-btn" class="submit-btn" disabled>
+                    <span class="btn-text">Odeslat</span>
+                    <span class="btn-loader hidden"></span>
+                </button>
+            </section>
+
+            <div id="status" class="status hidden"></div>
+        </main>
+
+        <footer class="footer">
+            <small>Data se ukládají automaticky</small>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
